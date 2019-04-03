@@ -1,3 +1,6 @@
+## Drone class
+- Save each drone's features
+
 ## State class
 - Save drone's states, features
 
